@@ -5,7 +5,28 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    char symble = 43;
+    int number = 0;
+    int number2 = -1;
+    while (number < 10) {
+        number2 = -1;
+        while (number2 < number) {
+            std::cout << symble;
+            number2++;
+        }
+        std::cout << "\n";
+        number++;
+    }
+    std::cout << "\n";
+    while (number > 0) {
+        number2 = 0;
+        while (number2 < number) {
+            std::cout << symble;
+            number2++;
+        }
+        std::cout << "\n";
+        number--;
+    }
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
