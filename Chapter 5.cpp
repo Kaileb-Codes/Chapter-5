@@ -5,7 +5,23 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int pop, days, days2;
+    float growth;
+    std::cout << "I have a few questions for you.\n";
+    std::cout << "How many organisms start out?\n";
+    std::cin >> pop;
+    std::cout << "By what percentage goes this population grow each day? (use the decimal form)\n";
+    std::cin >> growth;
+    std::cout << "How many days will it be?\n";
+    std::cin >> days;
+    days2 = 0;
+    days++;
+        while (days2 < days)
+        {
+            std::cout << "On day " << days2 << " there are " << pop << " organisms\n";
+            pop = pop + (pop * growth);
+            days2++;
+        }
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
