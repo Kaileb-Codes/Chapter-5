@@ -2,11 +2,36 @@
 //
 
 #include <iostream>
+#include <random>
 
 int main()
 {
-    std::cout << "Hello World!\n";
-}
+    std::random_device rd;
+    std::mt19937 num(rd());
+    std::uniform_int_distribution<int> random(1, 1000);
+    int rand1 = random(num);
+    int guess = -25;
+    int number = 1;
+    std::cout << "I have thought of a random number, can you guess it?\n";
+    while (guess != rand1) {
+        std::cin >> guess;
+        if (guess == rand1)
+        {
+            std::cout << "CORRECT!!!\n";
+        }
+        else {
+            if (guess > rand1) {
+                std::cout << "Too high, try again\n";
+            }
+            else {
+                std::cout << "Too low, try again\n";
+            }
+            number++;
+        }
+    }
+    std::cout << "It took you " << number << " guesses.";
+    };
+
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
